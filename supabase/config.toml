@@ -1,0 +1,6 @@
+# MarketSphere Supabase configuration
+
+project_id = "marketsphere"
+
+[functions.payment-webhook]
+verify_jwt = false

@@ -1,0 +1,9 @@
+{
+  "projectId": "73576102",
+  "functions": {
+    "payment-webhook": {
+      "hasChanged": false,
+      "hash": "27e0af7edb9abd5db2f2e0fbf30d323495cafc6226e9504253c7e0608db9b3ba"
+    }
+  }
+}
